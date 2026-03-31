@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2>Shop Manager</h2>
+            <ul>
+                <li>Dashboard</li>
+                <li>Products</li>
+                <li>Orders</li>
+                <li>Settings</li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header>
+                <h1>Sales Overview</h1>
+                <button id="add-product-btn">+ Add Product</button>
+            </header>
+
+            <div class="stats-grid">
+                <div class="stat-card">Total Sales: <span id="total-sales">$0</span></div>
+                <div class="stat-card">Orders: <span id="order-count">0</span></div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="salesChart"></canvas>
+            </div>
+
+            <div class="product-list">
+                <h3>Recent Products</h3>
+                <table id="productTable">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
